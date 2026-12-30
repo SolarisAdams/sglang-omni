@@ -1,0 +1,23 @@
+sglang_omni/models/llada3_live/talker/stage.py
+  s_6f508888b5d72d::t_c100807897453e 58-59,62-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7bba1f86a2a227fcbe0636da673dec6b5d8bfd17",
+  "prompts": {},
+  "sessions": {
+    "s_6f508888b5d72d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c4ed-141b-7d52-a75b-c01480866d4f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shanhui <yuxin.myx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c100807897453e": 8,
+    "t_fe20588eaf078c": 8
+  }
+}
