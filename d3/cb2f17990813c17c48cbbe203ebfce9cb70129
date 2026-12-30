@@ -1,0 +1,87 @@
+tests/unit_test/llada3_live/test_streaming.py
+  s_6f508888b5d72d::t_ea36af1dd86e67 137
+  s_6f508888b5d72d::t_c0edd286fe122c 105
+tests/unit_test/llada3_live/test_speech.py
+  s_6f508888b5d72d::t_ea36af1dd86e67 36,73,80,192-193,197,201-206,208,211,219-220,223-225,229-234,241
+  s_6f508888b5d72d::t_c6ddfd8823a157 159-161,163-168,172,174-184
+  s_6f508888b5d72d::t_9dbb74f0edf4db 130,136-137,194-196,198-200,207,209-210,212-215
+  s_6f508888b5d72d::t_26dcc65b36d0b2 124-126
+  s_6f508888b5d72d::t_54e5865740ed66 226-228
+  s_6f508888b5d72d::t_289becbea4d774 127-129,131-135,138-147
+sglang_omni/models/llada3_live/realtime.py
+  s_6f508888b5d72d::t_2c77c41309d774 20,22,25,65-66,71-74,82-84
+  s_6f508888b5d72d::t_9dbb74f0edf4db 67-70,81
+  s_6f508888b5d72d::t_bc511958efe299 75-80
+  s_6f508888b5d72d::t_fb4cf47329343c 85
+tests/unit_test/llada3_live/test_session.py
+  s_6f508888b5d72d::t_9ccfca5988732e 89-91
+  s_6f508888b5d72d::t_08a2db8df30487 274-275
+  s_6f508888b5d72d::t_9dbb74f0edf4db 84-86
+  s_6f508888b5d72d::t_c6ddfd8823a157 78-79,87-88,92-93,220-221,228,230-239,271-273
+  s_6f508888b5d72d::t_54e5865740ed66 222-227
+  s_6f508888b5d72d::t_ea36af1dd86e67 229,268-269
+  s_6f508888b5d72d::t_4ea9a8c2b8d53c 240-241
+sglang_omni/models/llada3_live/speech.py
+  s_6f508888b5d72d::t_bc511958efe299 118-120
+  s_6f508888b5d72d::t_2c77c41309d774 70-71,229,242-247
+  s_6f508888b5d72d::t_54e5865740ed66 270-272
+  s_6f508888b5d72d::t_9dbb74f0edf4db 196-198,203,393
+  s_6f508888b5d72d::t_a82afa7d110706 200-202,204-207,257-258,260,273-275
+docs/cookbook/llada3_live.md
+  s_6f508888b5d72d::t_c6ddfd8823a157 70-71
+  s_6f508888b5d72d::t_a82afa7d110706 40,72
+sglang_omni/models/llada3_live/adapter.py
+  s_6f508888b5d72d::t_54e5865740ed66 242-246
+  s_6f508888b5d72d::t_a82afa7d110706 22,49,219-222,247-252
+sglang_omni/models/llada3_live/talker/speech_text.py
+  s_6f508888b5d72d::t_5a6386284ce7ee 74-77,80
+  s_6f508888b5d72d::t_2c77c41309d774 7-11,58-59,66,82
+  s_6f508888b5d72d::t_54e5865740ed66 151-159
+  s_6f508888b5d72d::t_ea36af1dd86e67 160
+  s_6f508888b5d72d::t_a82afa7d110706 83,133-139
+  s_6f508888b5d72d::t_08a2db8df30487 12,60-61,67-70,78-79,81
+  s_6f508888b5d72d::t_40f3bd596671bc 71-73
+sglang_omni/models/llada3_live/engine.py
+  s_6f508888b5d72d::t_a82afa7d110706 154
+sglang_omni/models/llada3_live/protocol.py
+  s_6f508888b5d72d::t_a82afa7d110706 404-405
+sglang_omni/models/llada3_live/talker/token_stream.py
+  s_6f508888b5d72d::t_a82afa7d110706 31
+sglang_omni/models/llada3_live/audio.py
+  s_6f508888b5d72d::t_d4a6b1d0b1d596 79-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d3cb2f17990813c17c48cbbe203ebfce9cb70129",
+  "prompts": {},
+  "sessions": {
+    "s_6f508888b5d72d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c4ed-141b-7d52-a75b-c01480866d4f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shanhui <yuxin.myx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_08a2db8df30487": 16,
+    "t_1d4e66a0ec1d93": 16,
+    "t_26dcc65b36d0b2": 19,
+    "t_2c77c41309d774": 16,
+    "t_40f3bd596671bc": 16,
+    "t_54e5865740ed66": 19,
+    "t_5a6386284ce7ee": 16,
+    "t_5d18ba0b8a3678": 16,
+    "t_6d0c4b95b55243": 19,
+    "t_9ccfca5988732e": 16,
+    "t_9dbb74f0edf4db": 16,
+    "t_a82afa7d110706": 19,
+    "t_bc511958efe299": 16,
+    "t_c0edd286fe122c": 19,
+    "t_c6ddfd8823a157": 16,
+    "t_d4a6b1d0b1d596": 19,
+    "t_ea36af1dd86e67": 19
+  }
+}
